@@ -214,4 +214,8 @@ Argument indiqué : $ARGUMENTS
 
 Les sources sont, dans cet ordre de priorité : la conversation de coaching en cours, puis les fichiers du dossier de la matière où je travaille (`analyse_evaluation_*.md` et `bilan_coaching_*.md`, en prenant les plus récents sauf indication contraire dans l’argument). Si ni la conversation ni ces fichiers ne contiennent de séance de coaching, dis-le-moi et propose de lancer `/analyse` puis `/coach` d’abord, au lieu d’inventer le contenu de la séance.
 
-Écris le document dans un fichier Markdown du dossier de la matière (nom du type `fiche_<sujet>_<date>.md`), puis indique-moi seulement le chemin du fichier.
+Écris le document dans un fichier Markdown du dossier de la matière (nom du type `fiche_<matière>_<sujet>_<date>.md`).
+
+Génère ensuite le **PDF imprimable** en suivant la section « Fiches PDF » de `CLAUDE.md` (même structure pour toutes les matières, noir et blanc, A4) : `node outils/fiche_pdf.js <fiche.md> <matière>/devoir_<N>_fiche.pdf "<Matière>" "Devoir n°<N>"`. Le numéro du devoir est celui indiqué dans l’argument, sinon le suivant dans le dossier de la matière. Ajoute une ligne au registre des devoirs de `CLAUDE.md`.
+
+Indique-moi seulement les chemins du fichier Markdown et du PDF.
