@@ -1,6 +1,6 @@
 # School-Space — conventions de travail
 
-Dépôt de travail scolaire : un dossier par matière (`anglais/`, `mécanique appliquée/`…). Commandes disponibles : `/analyse` (analyse d'une copie), `/coach` (séance de coaching), `/fiche` (fiche de cours personnalisée), `/flashcard` (flashcards Anki+ en quatre fichiers Excel).
+Dépôt de travail scolaire : un dossier par matière (`anglais/`, `mécanique appliquée/`…). Commandes disponibles : `/analyse` (analyse d'une copie), `/coach` (séance de coaching), `/fiche` (fiche de cours personnalisée), `/flashcard` (flashcards Anki+ en quatre fichiers Excel), `/evaluation` (nouvelle évaluation inédite : le **sujet est toujours remis en PDF**).
 
 ## Fichiers d'une matière
 
@@ -12,6 +12,8 @@ Dans le dossier de la matière :
 | `bilan_coaching_<date>.md` | bilan de la séance de coaching (`/coach`) |
 | `fiche_<matière>_<sujet>_<date>.md` | fiche de cours en Markdown (source du PDF) |
 | `devoir_<N>_fiche.pdf` | **fiche imprimable** (voir ci-dessous) |
+| `evaluation_<matière>_devoir_<N>_sujet.md` et `devoir_<N>_evaluation_sujet.pdf` | sujet de la nouvelle évaluation (`/evaluation`) ; le PDF est toujours livré à l'utilisateur, sans corrigé |
+| `devoir_<N>_evaluation_correction.md` | correction et analyse comparative, écrite seulement après la remise de la copie |
 | `flashcards_devoir_<N>/` | quatre fichiers `.xlsx` pour Anki+ (`/flashcard`) : `01_cartes_basiques`, `02_cartes_recto_verso`, `03_cartes_textes_a_trous`, `04_cartes_saisie` |
 
 Le numéro `N` est propre à chaque matière : celui donné par l'utilisateur, sinon le suivant dans le dossier de la matière.

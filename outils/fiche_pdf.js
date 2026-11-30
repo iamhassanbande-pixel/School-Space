@@ -2,11 +2,16 @@
 // Convertit une fiche Markdown en PDF A4 noir et blanc (même mise en page pour toutes les matières).
 //
 // Usage :
-//   node outils/fiche_pdf.js <fiche.md> <sortie.pdf> "<Matière>" "<Devoir n°N>"
+//   node outils/fiche_pdf.js <fiche.md> <sortie.pdf> "<Matière>" "<Devoir n°N>" ["<Libellé du pied de page>"]
 //
-// Exemple :
+// Le libellé du pied de page vaut « Fiche de consolidation » par défaut ; pour un sujet d'évaluation,
+// passer par exemple « Évaluation — Sujet ».
+//
+// Exemples :
 //   node outils/fiche_pdf.js anglais/fiche_anglais_temps-pronoms-consigne_2026-11-30.md \
 //        anglais/devoir_1_fiche.pdf "Anglais" "Devoir n°1"
+//   node outils/fiche_pdf.js anglais/evaluation_anglais_devoir_1_sujet.md \
+//        anglais/devoir_1_evaluation_sujet.pdf "Anglais" "Devoir n°1" "Évaluation — Sujet"
 //
 // Prérequis : pandoc et Playwright (Chromium) installés. Le style est dans outils/fiche.css.
 
@@ -15,9 +20,9 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
-const [, , src, out, matiere = '', devoir = ''] = process.argv;
+const [, , src, out, matiere = '', devoir = '', libelle = 'Fiche de consolidation'] = process.argv;
 if (!src || !out) {
-  console.error('Usage : node outils/fiche_pdf.js <fiche.md> <sortie.pdf> "<Matière>" "<Devoir n°N>"');
+  console.error('Usage : node outils/fiche_pdf.js <fiche.md> <sortie.pdf> "<Matière>" "<Devoir n°N>" ["<Libellé du pied de page>"]');
   process.exit(1);
 }
 
@@ -31,7 +36,7 @@ const body = execFileSync(
 const css = fs.readFileSync(path.join(__dirname, 'fiche.css'), 'utf8');
 const html = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><style>${css}</style></head><body>${body}</body></html>`;
 
-const label = esc([matiere, devoir, 'Fiche de consolidation'].filter(Boolean).join(' — '));
+const label = esc([matiere, devoir, libelle].filter(Boolean).join(' — '));
 const footer =
   `<div style="font-family:'Liberation Sans',Arial,sans-serif;font-size:8.5px;color:#000;width:100%;` +
   `padding:0 18mm;display:flex;justify-content:space-between;">` +
