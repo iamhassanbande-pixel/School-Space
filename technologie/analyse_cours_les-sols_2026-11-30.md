@@ -208,6 +208,12 @@ Ces points sont signalés sans être corrigés d'autorité. Ils sont à confront
 
 ## 9. Suite du workflow
 
-- [ ] Durée de révision choisie : **à indiquer**
-- [ ] Option retenue (A / B / C) : à définir selon la durée
-- [ ] Supports produits : à venir (selon l'option)
+- [x] Durée de révision choisie : **3 h** sur le cours (2 h + pause de 20 min + 1 h), puis une séance séparée de 2 h à partir du devoir corrigé (total 5 h)
+- [x] Option retenue : **A resserrée** (paramètres d'état et Atterberg en profondeur) + **B** pour le reste ; approche guidée, l'élève fait les calculs, correction donnée après sa tentative
+- [x] Programme validé le 2026-11-30 :
+  - Bloc 1 (2 h) : diagnostic 10 min · Chap. 1 20 min · comportement des sols 15 min · paramètres d'état 75 min (4 exercices)
+  - Bloc 2 (1 h) : granulométrie 10 min · ES et ID 10 min · Atterberg 25 min · VBS 5 min · synthèse 10 min
+- [ ] Séance du bloc 1 : en cours
+- [ ] Séance du bloc 2 : à faire
+- [ ] Supports (fiche PDF + flashcards Anki+) : à produire après la séance du devoir corrigé (devoir n°1, sauf indication contraire), pour intégrer les erreurs réelles
+- [ ] Points à vérifier avec le professeur : § 7
