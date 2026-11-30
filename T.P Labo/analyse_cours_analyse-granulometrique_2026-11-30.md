@@ -148,6 +148,6 @@ Ces points sont signalés sans être corrigés d'autorité. Ils sont à confront
 
 ## 9. Suite du workflow
 
-- [ ] Durée de révision choisie : *à renseigner*
-- [ ] Option retenue (A / B / C) : *à renseigner*
-- [ ] Programme de travail proposé et validé : *à renseigner*
+- [x] Durée de révision choisie : aucune séance interactive (temps non disponible)
+- [x] Option retenue : **C** (production directe des supports)
+- [x] Supports produits : `fiche_tp-labo_analyse-granulometrique_2026-11-30.md` + `fiche_analyse-granulometrique.pdf` ; `flashcards_analyse-granulometrique/` (4 fichiers .xlsx, 88 cartes)
