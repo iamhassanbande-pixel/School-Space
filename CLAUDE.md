@@ -44,6 +44,6 @@ Mise en page, définie dans `outils/fiche.css` et `outils/fiche_pdf.js`, à **ne
 
 | N° | Matière | Évaluation | Fichiers |
 |---|---|---|---|
-| 1 | Anglais | Test du 17 novembre 2026 (06/20) | `anglais/analyse_evaluation_2026-11-17.md`, `anglais/bilan_coaching_2026-11-30.md`, `anglais/fiche_anglais_temps-pronoms-consigne_2026-11-30.md`, `anglais/devoir_1_fiche.pdf`, `anglais/flashcards_devoir_1/` (4 fichiers .xlsx, 52 cartes) |
+| 1 | Anglais | Test du 17 novembre 2026 (06/20) | `anglais/analyse_evaluation_2026-11-17.md`, `anglais/bilan_coaching_2026-11-30.md`, `anglais/fiche_anglais_temps-pronoms-consigne_2026-11-30.md`, `anglais/devoir_1_fiche.pdf`, `anglais/flashcards_devoir_1/` (4 fichiers .xlsx, 52 cartes), `anglais/evaluation_anglais_devoir_1_sujet.md`, `anglais/devoir_1_evaluation_sujet.pdf`, `anglais/devoir_1_evaluation_correction.md` (évaluation de contrôle : 17,5/20) |
 
 À chaque nouveau devoir, ajouter une ligne à ce tableau.
