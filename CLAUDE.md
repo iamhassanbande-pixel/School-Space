@@ -1,6 +1,6 @@
 # School-Space — conventions de travail
 
-Dépôt de travail scolaire : un dossier par matière (`anglais/`, `mécanique appliquée/`…). Commandes disponibles : `/analyse` (analyse d'une copie), `/coach` (séance de coaching), `/fiche` (fiche de cours personnalisée), `/flashcard` (flashcards Anki+ en quatre fichiers Excel), `/evaluation` (nouvelle évaluation inédite : le **sujet est toujours remis en PDF**).
+Dépôt de travail scolaire : un dossier par matière (`anglais/`, `mécanique appliquée/`…). Commandes disponibles : `/analyse` (analyse d'une copie), `/coach` (séance de coaching), `/fiche` (fiche de cours personnalisée), `/flashcard` (flashcards Anki+ en quatre fichiers Excel), `/evaluation` (nouvelle évaluation inédite : le **sujet est toujours remis en PDF**), `/pr` (pull request de la session, en tenant compte des autres sessions ouvertes en parallèle ; `/pr fusionner` la fusionne aussi).
 
 ## Fichiers d'une matière
 
@@ -17,6 +17,10 @@ Dans le dossier de la matière :
 | `flashcards_devoir_<N>/` | quatre fichiers `.xlsx` pour Anki+ (`/flashcard`) : `01_cartes_basiques`, `02_cartes_recto_verso`, `03_cartes_textes_a_trous`, `04_cartes_saisie` |
 
 Le numéro `N` est propre à chaque matière : celui donné par l'utilisateur, sinon le suivant dans le dossier de la matière.
+
+## Sessions en parallèle
+
+Plusieurs sessions travaillent en même temps, chacune sur sa branche `claude/…` et dans le dossier d'**une seule matière**. Une session ouverte avant une fusion ne voit pas les dossiers fusionnés depuis : c'est normal, ne pas les recréer. Pour proposer le travail d'une session : `/pr` (jamais de force-push, jamais toucher aux branches des autres sessions, conflits de `CLAUDE.md` résolus en gardant toutes les lignes).
 
 ## Fiches PDF : même structure pour toutes les matières
 
