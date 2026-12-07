@@ -45,5 +45,6 @@ Mise en page, définie dans `outils/fiche.css` et `outils/fiche_pdf.js`, à **ne
 | N° | Matière | Évaluation | Fichiers |
 |---|---|---|---|
 | 1 | Anglais | Test du 17 novembre 2026 (06/20) | `anglais/analyse_evaluation_2026-11-17.md`, `anglais/bilan_coaching_2026-11-30.md`, `anglais/fiche_anglais_temps-pronoms-consigne_2026-11-30.md`, `anglais/devoir_1_fiche.pdf`, `anglais/flashcards_devoir_1/` (4 fichiers .xlsx, 52 cartes) |
+| 1 | T.P. Labo (granulats) | Devoir de T.P. du 18 novembre 2026 (09/20) | `T.P. Labo/analyse_evaluation_2026-11-18.md`, `T.P. Labo/devoir_TP_labo_2026-11-18_sujet_et_copie.pdf` |
 
 À chaque nouveau devoir, ajouter une ligne à ce tableau.
